@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "models": [
+    { "id": "a1", "name": "Air Groove",   "dff": 1200000, "txd": 1258291 },
+    { "id": "a2", "name": "Yu Takasaki",  "dff": 900000,  "txd": 1677721 },
+    { "id": "a3", "name": "Chiyono",      "dff": 932000,  "txd": 3040870 },
+    { "id": "a4", "name": "Marin",        "dff": 1100000, "txd": 9751756 },
+    { "id": "a5", "name": "SpongeBob",    "dff": 800000,  "txd": 1363148 },
+    { "id": "a6", "name": "1spiderBND",   "dff": 400000,  "txd": 419430 }
+  ]
+}
